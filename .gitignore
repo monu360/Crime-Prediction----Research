@@ -1,0 +1,33 @@
+# OS / editor junk
+.DS_Store
+
+# Model training intermediates
+catboost_info/
+*.pkl
+
+# ============================================================
+# DATA REDISTRIBUTION POLICY
+# Third-party / raw data must NOT be committed to this repository
+# unless redistribution is explicitly permitted by the original
+# data source. The NCRB crime data, World Weather Online weather
+# data, and Census of India data are subject to their own terms;
+# derived/processed datasets built from them are therefore also
+# excluded. See docs/DATA_SOURCES.md for source links and the
+# Data Availability statement in the accompanying manuscript.
+# ============================================================
+
+# Raw / third-party source data
+Data Integration/*.csv
+Data Integration/*.xlsx
+Data Integration/Master_Dataset_Comprehensive_Data_Dictionary.xlsx
+
+# Merged / preprocessed / final datasets
+Preprocess and EDA/*.csv
+Preprocess and EDA/*.xlsx
+
+# Reconstructed train/test splits and encoders/scalers
+Data split/**/*.csv
+Data split/**/*.pkl
+
+# Per-observation prediction outputs (contain derived crime values)
+*_Predictions.xlsx
